@@ -355,6 +355,7 @@ Make a PR if you want to include your paper on this list or if you've found a co
 - **Why mask diffusion does not work** — *September 25, 2025* <i><a href="https://arxiv.org/abs/2510.03289v1" target="_blank">arXiv</a></i>
 
 ## Applications
+- **Diffusion Large Language Models as Judges: Accuracy, Latency and Biases** — *November 13, 2026* (EACL 2027) <i><a href="https://arxiv.org/abs/2611.36705" target="_blank">arXiv</a></i> · <i><a href="https://github.com/epfl-mints/dllms-as-judges" target="_blank">Code</a></i> · <i><a href="https://epfl-mints.github.io/dllms-as-judges/" target="_blank">Page</a></i>
 - **DELA: Learning Controllable Edits for Diffusion Language Models** — *October 23, 2026* <i><a href="https://arxiv.org/abs/2610.32096" target="_blank">arXiv</a></i>
 - **DiffResearch: Accelerating Deep Research with Diffusion Language Models** — *October 20, 2026* <i><a href="https://arxiv.org/abs/2610.28909" target="_blank">arXiv</a></i>
 - **DiffuPlan: Editable Planning State for Diffusion Language Model Agents** — *October 17, 2026* <i><a href="https://arxiv.org/abs/2610.24717" target="_blank">arXiv</a></i>
